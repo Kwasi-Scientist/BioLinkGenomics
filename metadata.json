@@ -1,0 +1,6 @@
+{
+  "name": "BioLink Genomics",
+  "description": "A routed React prototype for the BioLink Genomics public website and client portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
